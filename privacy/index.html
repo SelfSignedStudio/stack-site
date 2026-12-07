@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stack Privacy Policy</title>
+<style>
+  :root { --paper: #F4F0E8; --ink: #1C1B19; --muted: #6B665E; --rule: #E0D9CC; --accent: #2F5D62; }
+  @media (prefers-color-scheme: dark) { :root { --paper: #1C1B19; --ink: #F4F0E8; --muted: #B5AFA4; --rule: #3A3732; --accent: #8FB5B9; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 30px; font-weight: normal; margin: 0 0 4px; }
+  .meta { font: 12px/1.4 ui-monospace, Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 32px; }
+  h2 { font-size: 19px; font-weight: normal; font-style: italic; margin: 32px 0 8px; padding-top: 24px; border-top: 1px solid var(--rule); }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 20px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Stack Privacy Policy</h1>
+  <p class="meta">Effective 7 December 2026</p>
+
+  <p>Stack is an Android app that tells you which skincare products to use tonight and tomorrow morning. You add the products on your shelf, answer a few safety and tolerance questions, and a set of fixed rules on your phone builds each routine. Gemini, an AI model made by Google, is used only to identify products and read their ingredients. This policy explains what the app handles and where it goes.</p>
+
+  <h2>Camera, photos and on-device processing</h2>
+  <ul>
+    <li><strong>Camera</strong>, with your permission: used only while you are adding a product, to photograph its front and, if needed, its ingredient label.</li>
+    <li><strong>Photo picker</strong>: you can pick existing photos instead. Stack sees only the photos you pick and has no access to the rest of your library. It doesn't ask for storage or media location permission.</li>
+    <li><strong>Barcodes</strong> are read on your phone with Google's ML Kit, using a model built into the app.</li>
+    <li><strong>Product cutouts</strong> (the product separated from its background) are made on your phone with ML Kit Subject Segmentation. Google Play services downloads that model when the app is installed. Google says ML Kit may contact its servers for model updates and send it usage and performance metrics, but your images are processed on the phone.</li>
+  </ul>
+
+  <h2>What leaves your phone</h2>
+  <p>When you add a product, or ask Stack to find a picture or directions for one on your shelf, it sends the following to Google's Gemini API (generativelanguage.googleapis.com):</p>
+  <ul>
+    <li>your photo of the product's front and of its ingredient label, if you took one, resized and re-encoded first;</li>
+    <li>the barcode number, if one was read, and the product's name;</li>
+    <li>pictures of the product found on shop and brand websites, and cutouts made from them, so Gemini can check that they show your product and only its packaging. Your own front photo goes with them to compare against.</li>
+  </ul>
+  <p>To identify a product, Gemini searches the web with Google Search. Those searches are run by Google, not by your phone.</p>
+  <p>Your profile and safety answers (such as pregnancy or isotretinoin), your routines, what you used and when, your skin check-ins and your treatments are never sent. Gemini doesn't decide your routine; the rules on your phone do.</p>
+  <p>Each request is made with the Gemini API key you entered in Settings. If you haven't entered one, test copies of Stack use a key built into the app, issued by the developer. Usage is billed to the Google account and project that issued the key: yours, or, for the built-in key, the developer's. The project's owner can see usage and costs for the key in Google AI Studio. Request logging is not turned on for the built-in key's project, so the developer does not see the photos you send. Google processes requests under the Gemini API terms: for a key with billing turned on, Google says it does not use requests to improve its products; for a free-tier key, Google may use them to improve its products, and people at Google may review them.</p>
+  <p>To find a clean picture of a product, Stack also opens the shop and brand pages that the search found, and the images on them, directly from your phone. Those websites see an ordinary request from your phone's internet address, as when you visit them in a browser. No cookies, account details or anything about you are sent with it.</p>
+
+  <h2>What is stored on your phone</h2>
+  <ul>
+    <li>Your shelf: each product's name, brand, actives, ingredients, size, how much is left, when you opened it, directions, the pages its details came from, your photos of it and its cutout image.</li>
+    <li>What you used and when, your morning skin check-ins, and products waiting to be looked up.</li>
+    <li>Treatments you log: type, date, and any provider, area, settings, cost and notes you add.</li>
+    <li>Your profile: your safety answers (pregnant or breastfeeding, isotretinoin, prescription retinoid and its nights), tolerance, retinoid experience, skin concerns and where you are in the retinoid ramp.</li>
+    <li>Your settings, such as when your day starts.</li>
+    <li>Your Gemini API key, if you entered one, encrypted with a key held in Android's hardware-backed Keystore.</li>
+  </ul>
+
+  <h2>Backup</h2>
+  <p>If backup is turned on for your phone, Android includes Stack's data in its own backup to your Google account, so a new phone can restore it: your shelf, history, check-ins, treatments, profile (including your safety answers) and settings. Your photos and product pictures are left out of that backup, and so is your API key. A direct transfer from your old phone to a new one moves the photos and pictures too, but not the key. After a restore, add your key again in Settings.</p>
+
+  <h2>What Stack does not do</h2>
+  <p>There is no Stack server and no account. The app contains no analytics, advertising or tracking code, and it sends nothing to the developer. Apart from the requests to Google's Gemini API and to the product pages described above, it makes no network requests.</p>
+
+  <h2>Deleting your data</h2>
+  <p>Deleting a product removes it from your shelf. Reset onboarding in Settings clears your profile, shelf, check-ins and history. Removing your key in Settings wipes it from the phone. Uninstalling Stack deletes everything it stored on the phone. To delete data from a Google backup, manage backups in your Google account.</p>
+
+  <h2>Not medical advice</h2>
+  <p>Stack suggests an order and schedule for products you already own, from general rules about common skincare ingredients. It is not medical advice, makes no diagnoses, and doesn't replace a dermatologist, doctor or pharmacist, especially during pregnancy or on prescription treatment.</p>
+
+  <h2>Children</h2>
+  <p>Stack is not directed at children under 13.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the new version will be posted at this address with a new effective date. Questions: <a href="mailto:privacy@selfsigned.studio">privacy@selfsigned.studio</a>.</p>
+</main>
+</body>
+</html>
